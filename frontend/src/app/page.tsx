@@ -85,7 +85,7 @@ export default function Dashboard() {
           const rawData = event.data.trim();
           if (!rawData) return;
 
-          const jsonChunks = rawData.split(/}(?={)/).map((chunk, i, arr) => i === arr.length - 1 ? chunk : chunk + '}');
+          const jsonChunks = rawData.split(/}(?={)/).map((chunk: string, i: number, arr: string[]) => i === arr.length - 1 ? chunk : chunk + '}');
 
           let newPnLDelta = 0;
           const incomingTrades: TradeDetails[] = [];

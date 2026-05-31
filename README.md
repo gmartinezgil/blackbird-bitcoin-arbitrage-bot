@@ -177,6 +177,7 @@ docker-compose up --build
 ```
 
 Backend services, machine learning pipelines, and the real-time dashboard will be deployed automatically.
+Once deployed use http://localhost:3000 to access it.
 
 ---
 
@@ -187,7 +188,6 @@ Backend services, machine learning pipelines, and the real-time dashboard will b
 
 **Blackbird Hedge Fund Presentation**
 - 📄 [Presentation](./docs/investor-deck.pdf)
-- 
 ---
 
 # Roadmap
